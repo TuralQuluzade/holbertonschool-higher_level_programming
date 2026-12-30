@@ -1,9 +1,7 @@
 #!/usr/bin/python3
 def uppercase(str):
-    result = ""
-    for i in str:
-        if ord(i) > 96:
-            result += chr(ord(i) - 32)
-            continue
-        result += i
-    return result
+    for c in str:
+        if ord(c) >= 97 and ord(c) <= 122:
+            c = chr(ord(c) - 32)
+        print("{}".format(c), end="")
+    print("")
