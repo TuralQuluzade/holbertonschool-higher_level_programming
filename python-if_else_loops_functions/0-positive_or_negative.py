@@ -1,3 +1,4 @@
+#!/usr/bin/python3
 import random
 randomNum = random.randint(-10,10)
 if randomNum > 0 :
