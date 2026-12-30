@@ -1,8 +1,9 @@
 #!/usr/bin/python3
-def islower(x):
-    if len(x)==0:
-        raise TypeError
-    return str(x).islower()
+def islower(c):
+    if ord(c) >= 97 and ord(c) <= 122:
+        return True
+    else:
+        return False
 
 print("a is {}".format("lower" if islower("a") else "upper"))
 print("H is {}".format("lower" if islower("H") else "upper"))
